@@ -1,0 +1,8 @@
+{
+  "name": "Smart Farmer Assistant",
+  "description": "Mobile-first agricultural decision support platform for Indian farmers with bilingual English and Telugu guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
